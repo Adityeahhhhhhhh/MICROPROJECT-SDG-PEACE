@@ -1,0 +1,299 @@
+
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e4edf7;   /* calm soft blue */
+    color: #12324a;
+    line-height: 1.6;
+}
+
+
+
+header {
+    display: flex;
+    justify-content: space-between;   /* pushes text left & icon right */
+    align-items: center;
+    background: #d8d9db;
+    padding: 15px 25px;
+    border-bottom: 4px solid #d1ad45;
+    color: white;
+    
+}
+
+/* Title aligned left due to flex */
+header h1 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+
+.header-right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.india-icon {
+    width: 70px;
+    height: auto;
+    filter: drop-shadow(0 1px 3px rgba(0,0,0,0.3));
+}
+
+
+
+/* -----------------------------------------
+   NAVIGATION
+------------------------------------------ */
+
+nav {
+    text-align: center;
+    margin: 15px 0 25px 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 10px 24px;
+    display: inline-block;
+    background-color: #d7e4f7;
+    border-radius: 999px;           /* pill shape */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0b3b70;
+    font-size: 16px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s, transform 0.1s;
+}
+
+nav a:hover {
+    background-color: #1f6ec4;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+
+
+
+main {
+    max-width: 900px;
+    margin: 20px auto 30px auto;
+    background-color: #f7f9ff;
+    padding: 24px 26px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Smooth fade-in */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+
+/* -----------------------------------------
+   HEADINGS
+------------------------------------------ */
+
+h1 {
+    text-align: center;
+    color: #0b3b70;
+}
+
+h2, h3 {
+    text-align: center;
+    color: #145a9e;
+    margin-top: 20px;
+}
+
+
+/* -----------------------------------------
+   TEXT & PARAGRAPHS
+------------------------------------------ */
+
+p, ul, ol {
+    font-size: 16px;
+    line-height: 1.65;
+    color: #1a3c57;
+}
+
+
+/* -----------------------------------------
+   IMAGES
+------------------------------------------ */
+
+.content-image {
+    max-width: 100%;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+
+/* -----------------------------------------
+   TEXT + IMAGE ROWS
+------------------------------------------ */
+
+.text-image-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    margin: 25px 0;
+}
+
+.text-image-row p {
+    flex: 1;
+}
+
+.text-image-row img {
+    max-width: 250px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.18);
+}
+
+
+/* -----------------------------------------
+   FOOTER
+------------------------------------------ */
+
+footer {
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+    color: #0b3b70;
+    margin-top: 20px;
+}
+/* -----------------------------------------
+   CONTACT BOX (Government Style)
+------------------------------------------ */
+
+.contact-box {
+    background: #ffffff;
+    border: 2px solid #c8c8c8;         /* formal grey border */
+    padding: 28px 32px;
+    border-radius: 14px;
+    max-width: 650px;
+    margin: 35px auto;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    position: relative;
+}
+
+/* Golden top strip — official India look */
+.contact-box::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: #d1ad45;
+    border-radius: 14px 14px 0 0;
+}
+
+/* Labels */
+.contact-box label {
+    font-weight: 600;
+    color: #0b3b70;
+    letter-spacing: 0.3px;
+}
+
+/* Input + Textarea styling */
+.contact-box input[type="text"],
+.contact-box input[type="email"],
+.contact-box textarea {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 15px;
+    border: 1.7px solid #9bb4d6;
+    border-radius: 8px;
+    background-color: #f2f6fb;
+    transition: 0.25s all ease;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+    border-color: #1f6ec4;
+    background-color: #ffffff;
+    outline: none;
+}
+
+/* Submit button */
+.contact-box input[type="submit"] {
+    background-color: #1f6ec4;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.25s ease-in-out;
+}
+
+.contact-box input[type="submit"]:hover {
+    background-color: #0d4f91;
+    transform: translateY(-2px);
+}
+
+/* -----------------------------------------
+   ORGANIZATION CARDS (SDG 16 page only)
+------------------------------------------ */
+
+.org-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 30px 0;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.org-list li {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 16px 18px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    border: 1px solid #d6e1f2;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.org-list li b {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 6px;
+    color: #0b3b70;
+}
+
+.org-list li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.14);
+}
+
+/* Link inside card */
+.org-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 14px;
+    text-decoration: none;
+    color: #1f6ec4;
+    font-weight: 600;
+}
+
+.org-link:hover {
+    text-decoration: underline;
+}
